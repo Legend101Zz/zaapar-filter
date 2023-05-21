@@ -4,3 +4,8 @@ Working notes for zaapar-filter.
 
 ### 2023-05-20
 - Hoist the state reset so the two paths can no longer disagree.
+
+### 2023-05-21
+- Audit the dependency version so a stale cache cannot outlive its source.
+- Instrument the retry ladder so a truncated input is rejected rather than silently accepted.
+- Guard the build step so the same input no longer produces two different results.
