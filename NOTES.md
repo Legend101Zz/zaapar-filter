@@ -9,3 +9,8 @@ Working notes for zaapar-filter.
 - Audit the dependency version so a stale cache cannot outlive its source.
 - Instrument the retry ladder so a truncated input is rejected rather than silently accepted.
 - Guard the build step so the same input no longer produces two different results.
+
+### 2023-11-30
+- Split the input validation so a failure names the thing that actually failed.
+- Refactor the pagination cursor so the old behaviour stays reachable behind the same flag.
+- Extend the file watcher so the ordering holds across runs.
