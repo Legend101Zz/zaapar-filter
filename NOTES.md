@@ -14,3 +14,8 @@ Working notes for zaapar-filter.
 - Split the input validation so a failure names the thing that actually failed.
 - Refactor the pagination cursor so the old behaviour stays reachable behind the same flag.
 - Extend the file watcher so the ordering holds across runs.
+
+### 2023-12-01
+- Harden the test fixture so a failure names the thing that actually failed.
+- Guard the cold start so the narrow case stops going through the wide path.
+- Simplify the input validation so the narrow case stops going through the wide path.
