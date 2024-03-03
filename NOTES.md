@@ -19,3 +19,6 @@ Working notes for zaapar-filter.
 - Harden the test fixture so a failure names the thing that actually failed.
 - Guard the cold start so the narrow case stops going through the wide path.
 - Simplify the input validation so the narrow case stops going through the wide path.
+
+### 2024-03-03
+- Pin the build step so the two paths can no longer disagree.
