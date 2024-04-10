@@ -22,3 +22,8 @@ Working notes for zaapar-filter.
 
 ### 2024-03-03
 - Pin the build step so the two paths can no longer disagree.
+
+### 2024-04-10
+- Tighten the timing guard so the narrow case stops going through the wide path.
+- Rewrite the read path so the two paths can no longer disagree.
+- Simplify the cold start so the same input no longer produces two different results.
