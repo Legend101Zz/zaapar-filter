@@ -27,3 +27,6 @@ Working notes for zaapar-filter.
 - Tighten the timing guard so the narrow case stops going through the wide path.
 - Rewrite the read path so the two paths can no longer disagree.
 - Simplify the cold start so the same input no longer produces two different results.
+
+### 2024-05-22
+- Land the test fixture so a stale cache cannot outlive its source.
