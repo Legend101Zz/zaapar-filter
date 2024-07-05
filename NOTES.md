@@ -30,3 +30,6 @@ Working notes for zaapar-filter.
 
 ### 2024-05-22
 - Land the test fixture so a stale cache cannot outlive its source.
+
+### 2024-07-05
+- Refactor the timing guard so the message is written once and read by everyone.
