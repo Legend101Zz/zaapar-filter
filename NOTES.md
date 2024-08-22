@@ -33,3 +33,6 @@ Working notes for zaapar-filter.
 
 ### 2024-07-05
 - Refactor the timing guard so the message is written once and read by everyone.
+
+### 2024-08-22
+- Unify the environment variable so a failure names the thing that actually failed.
