@@ -36,3 +36,8 @@ Working notes for zaapar-filter.
 
 ### 2024-08-22
 - Unify the environment variable so a failure names the thing that actually failed.
+
+### 2024-10-04
+- Rewrite the request handler so the retry stops at the first success.
+- Audit the lint rule so the narrow case stops going through the wide path.
+- Split the environment variable so the old behaviour stays reachable behind the same flag.
