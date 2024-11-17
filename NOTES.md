@@ -41,3 +41,6 @@ Working notes for zaapar-filter.
 - Rewrite the request handler so the retry stops at the first success.
 - Audit the lint rule so the narrow case stops going through the wide path.
 - Split the environment variable so the old behaviour stays reachable behind the same flag.
+
+### 2024-11-17
+- Split the error message so the cost is paid once instead of once per page.
