@@ -44,3 +44,8 @@ Working notes for zaapar-filter.
 
 ### 2024-11-17
 - Split the error message so the cost is paid once instead of once per page.
+
+### 2025-01-12
+- Refactor the cache key so a truncated input is rejected rather than silently accepted.
+- Hoist the build step so the slow path is only taken when it is needed.
+- Instrument the pagination cursor so the slow path is only taken when it is needed.
