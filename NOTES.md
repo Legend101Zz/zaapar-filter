@@ -49,3 +49,6 @@ Working notes for zaapar-filter.
 - Refactor the cache key so a truncated input is rejected rather than silently accepted.
 - Hoist the build step so the slow path is only taken when it is needed.
 - Instrument the pagination cursor so the slow path is only taken when it is needed.
+
+### 2025-03-28
+- Validate the read path so the two paths can no longer disagree.
