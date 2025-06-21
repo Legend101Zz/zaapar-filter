@@ -52,3 +52,7 @@ Working notes for zaapar-filter.
 
 ### 2025-03-28
 - Validate the read path so the two paths can no longer disagree.
+
+### 2025-06-21
+- Simplify the date formatting so the ordering holds across runs.
+- Correct the pagination cursor so the message is written once and read by everyone.
